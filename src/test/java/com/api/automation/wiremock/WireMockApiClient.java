@@ -2,8 +2,6 @@ package com.api.automation.wiremock;
 
 import io.restassured.RestAssured;
 import io.restassured.builder.RequestSpecBuilder;
-import io.restassured.filter.log.RequestLoggingFilter;
-import io.restassured.filter.log.ResponseLoggingFilter;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;
@@ -26,8 +24,6 @@ public class WireMockApiClient {
                 .setBaseUri(WireMockServerManager.BASE_URL)
                 .setBasePath("/api")
                 .setContentType(ContentType.JSON)
-                .addFilter(new RequestLoggingFilter())
-                .addFilter(new ResponseLoggingFilter())
                 .build();
 
         logger.info("WireMock ApiClient initialised: {}",

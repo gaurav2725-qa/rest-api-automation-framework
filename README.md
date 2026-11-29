@@ -25,7 +25,7 @@ src
 - Reusable ApiClient with RequestSpecBuilder
 - API Key authentication
 - JSON Schema Validation
-- Allure reporting with request/response logs
+- Allure test reporting
 - TestNG parallel execution
 
 ## How To Run
