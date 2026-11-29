@@ -38,3 +38,8 @@ build/
 ### Mac OS ###
 .DS_Store
 .config.properties
+allure-results/
+allure-report/
+logs/
+*.log
+.idea/awsToolkit.xml
