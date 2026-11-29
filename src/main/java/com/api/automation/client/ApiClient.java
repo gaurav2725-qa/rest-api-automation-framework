@@ -26,7 +26,7 @@ public class ApiClient {
     private static void buildRequestSpec() {
         String baseUrl = ConfigManager.getInstance().get("base.url");
         String apiVersion = ConfigManager.getInstance().get("api.version");
-        String apiKey = ConfigManager.getInstance().get("api.key");
+        String apiKey = ConfigManager.getInstance().getRequired("api.key");
 
         requestSpec = new RequestSpecBuilder()
                 .setBaseUri(baseUrl)

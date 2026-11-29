@@ -29,7 +29,17 @@ src
 - TestNG parallel execution
 
 ## How To Run
+
+Set the required values in your shell before running tests. Java reads process
+environment variables directly; copying `.env.example` to `.env` does not load
+it automatically.
+
+```powershell
+$env:API_KEY = "<your API key>"
 mvn clean test
+```
+
+For CI, configure the repository secret `API_KEY`.
 
 ## API Under Test
 https://reqres.in
