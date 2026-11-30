@@ -9,7 +9,6 @@ import io.restassured.response.Response;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.testng.Assert;
-import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
@@ -23,11 +22,6 @@ public class WireMockTest {
     public void startWireMock() {
         WireMockServerManager.startServer();
         logger.info("WireMock server ready for tests");
-    }
-
-    @AfterClass
-    public void stopWireMock() {
-        WireMockServerManager.stopServer();
     }
 
     @Test

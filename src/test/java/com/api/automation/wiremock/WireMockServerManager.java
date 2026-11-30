@@ -19,6 +19,9 @@ public class WireMockServerManager {
             "http://localhost:" + PORT;
 
     public static void startServer() {
+        if (wireMockServer != null && wireMockServer.isRunning()) {
+            return;
+        }
         wireMockServer =
                 new com.github.tomakehurst.wiremock.WireMockServer(
                         WireMockConfiguration.wireMockConfig().port(PORT));

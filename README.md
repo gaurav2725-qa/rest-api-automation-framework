@@ -28,18 +28,19 @@ src
 - Allure test reporting
 - TestNG parallel execution
 
-## How To Run
+## Run the local end-to-end suite
 
-Set the required values in your shell before running tests. Java reads process
-environment variables directly; copying `.env.example` to `.env` does not load
-it automatically.
+The default TestNG suite starts its WireMock server on loopback, runs the API
+tests against deterministic fixtures, and stops the server afterward. It needs
+no external API, account, API key, or network access:
 
 ```powershell
-$env:API_KEY = "<your API key>"
-mvn clean test
+mvn test
 ```
 
-For CI, configure the repository secret `API_KEY`.
+For CI, the same local fixture suite runs without secrets. `BASE_URL` and
+`API_KEY` can override the example configuration for a separately authorized
+integration environment; do not put real values in tracked files.
 
-## API Under Test
-https://reqres.in
+The example `api.key` in `config.properties` is a non-secret fixture token.
+The framework's current test suite targets only `127.0.0.1:8089`.
