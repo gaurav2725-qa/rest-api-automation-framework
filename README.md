@@ -2,6 +2,19 @@
 
 Production-grade API testing framework built with REST Assured, TestNG, and Allure.
 
+## Description and workflow
+
+**Description:** A Java REST Assured, TestNG, and Allure framework for deterministic API checks, request
+handling, and JSON schema validation.
+
+**Workflow:**
+1. The default TestNG suite starts a local WireMock fixture.
+2. Reusable API clients send requests to the fixture and tests verify responses and schemas.
+3. The suite stops the fixture after tests; Allure results are available for reporting.
+
+**Run and validate:** Run `mvn test` for the local fixture suite; it requires no
+   external API or credentials.
+
 ## Tech Stack
 - Java 17
 - REST Assured 5.4.0
