@@ -1,6 +1,8 @@
 # REST API Automation Framework
 
-Production-grade API testing framework built with REST Assured, TestNG, and Allure.
+Runnable API testing example built with REST Assured, TestNG, and Allure. The
+current suite uses a local WireMock fixture; it is a portfolio demonstration,
+not a claim of production readiness.
 
 ## Tech Stack
 - Java 17
